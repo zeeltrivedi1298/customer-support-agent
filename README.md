@@ -1,6 +1,6 @@
 # Customer Support Agent
 
-AI-powered customer support system with LangGraph workflow orchestration, RAG (Retrieval-Augmented Generation), and intelligent routing.
+AI-powered customer support system with LangGraph workflow orchestration, RAG (Retrieval-Augmented Generation), and intelligent routing
 
 ## Features
 
